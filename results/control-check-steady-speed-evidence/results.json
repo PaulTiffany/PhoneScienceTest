@@ -1,0 +1,50 @@
+{
+  "experiment": "galileo-inclined-plane",
+  "source": "Participant-supplied measurements; not independently authenticated",
+  "time_unit": "seconds",
+  "distance_unit": "centimetres",
+  "time": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25
+  ],
+  "distance": [
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+  ],
+  "historical_input_sha256": null,
+  "linear": {
+    "coefficient": 40.0,
+    "predictions": [
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0
+    ],
+    "rmse": 0.0
+  },
+  "quadratic": {
+    "coefficient": 36.77221654749744,
+    "predictions": [
+      2.29826353421859,
+      9.19305413687436,
+      20.684371807967313,
+      36.77221654749744,
+      57.45658835546475
+    ],
+    "rmse": 8.110573937868658
+  },
+  "smaller_in_sample_error": "time",
+  "tie_tolerance": {
+    "relative": 1e-12,
+    "absolute": 1e-12
+  },
+  "commit": "d6ae8875ca27dd27ef047c78ad16a2a1fb565547",
+  "scope": "Descriptive comparison of two zero-intercept models; not a formal confirmation or fresh historical measurement."
+}
